@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title></title>
+	<script src="jquery-4.0.0.min.js"></script>
+</head>
+<body>
+<p id="test">заголовок1</p>
+<h2>test</h2>
+<p>test1</p>
+<div></div>
+	<script>
+let $elem = $('#test');
+$elem.detach();
+$elem.appendTo('div');
+	</script>
+</body>
+</html>

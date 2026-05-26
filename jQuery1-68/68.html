@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title></title>
+  <link rel='stylesheet' href="67.css"></script>
+	<script src="jquery-4.0.0.min.js"></script>
+</head>
+
+<body>
+<div id="wrapper">
+  <div id="test">text</div>
+</div>
+<p id="one"></p>
+<p id="two"></p>
+<p id="three"></p>
+<p id="four"></p>
+
+	<script>
+$(function() {
+  let wrapperOuterWidthNoMargin = $('#wrapper').outerWidth();
+  let wrapperOuterHeightNoMargin = $('#wrapper').outerHeight();
+  $('#three').text('Outer Width (no margin): ' + wrapperOuterWidthNoMargin +
+               ' Outer Height (no margin): ' + wrapperOuterHeightNoMargin);
+  let wrapperOuterWidthWithMargin = $('#wrapper').outerWidth(true);
+  let wrapperOuterHeightWithMargin = $('#wrapper').outerHeight(true);
+  $('#four').text('Outer Width (with margin): ' + wrapperOuterWidthWithMargin +
+               ' Outer Height (with margin): ' + wrapperOuterHeightWithMargin);
+});
+	</script>
+</body>
+</html>

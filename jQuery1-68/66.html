@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title></title>
+	<link rel='stylesheet' href="67.css"></script>
+	<script src="jquery-4.0.0.min.js"></script>
+</head>
+
+<body>
+<div id="wrapper">
+<div id="test">text</div>
+</div>
+<p id="one"></p>
+<p id="two"></p>
+<p id="three"></p>
+<p id="four"></p>
+	<script>
+$(function() {
+  let wrapperWidth = $('#wrapper').width();
+  let wrapperHeight = $('#wrapper').height();
+  $('#one').text('Width: ' + wrapperWidth + ' Height: ' + wrapperHeight);
+});
+
+	</script>
+</body>
+</html>
